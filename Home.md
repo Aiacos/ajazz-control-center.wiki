@@ -16,7 +16,7 @@ with, endorsed by, or supported by AJAZZ.
 
 <!-- BEGIN AUTOGEN: stats -->
 
-**13 devices** across 3 keyboard, 6 mouse, 4 streamdeck — 6 functional, 7 scaffolded.
+**15 devices** across 3 keyboard, 7 mouse, 5 streamdeck — 6 functional, 9 scaffolded.
 
 <!-- END AUTOGEN: stats -->
 
