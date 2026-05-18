@@ -67,7 +67,7 @@ each release. See [CHANGELOG.md](https://github.com/Aiacos/ajazz-control-center/
 
 <!-- BEGIN AUTOGEN: devices-by-family -->
 
-### Stream decks
+### Stream Dock macropads
 
 | Device | USB | Status | Features | Notes |
 |--------|-----|--------|----------|-------|
